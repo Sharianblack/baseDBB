@@ -15,7 +15,7 @@ import java.util.Optional;
 
 @WebServlet({"/login", "/login.html"})
 public class LoginServlet extends HttpServlet {
-    final static String USERNAME = "adri";
+    final static String USERNAME = "david";
     final static String PASSWORD = "12345";
 
     @Override
